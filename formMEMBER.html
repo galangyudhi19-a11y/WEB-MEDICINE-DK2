@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Member</title>
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      
+      <a href="index.html" class="logo">
+        <img src="Screenshot 2025-08-27 085906.png" alt="Logo Apotek" class="logo-img">
+        <span><h1>Apotek Medicine</h1></span>
+      </a>
+      <nav class="nav">
+        <a href="index.html" class="active">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="produk.html">Produk</a>
+        <a href="form.html" class="btn">Form Pemesanan</a>
+        <a href="formMEMBER.html" class="btn">Form Member</a>
+      </nav>
+    </div>
+  </header>
+
+  <center><h2>JOIN MEMBER MEDICINE</h2></center>
+
+  <fieldset style="width:50%; margin:auto;">
+    <legend><b>DATA PRIBADI</b></legend>
+
+    <form method="post" action="hasil.php" name="form_pendaftaran">
+      <table class="form-table">
+        <tr>
+          <td><label for="nama">Nama :</label></td>
+          <td><input type="text" name="nama" size="30" required placeholder="Masukkan Nama Anda"></td>
+        </tr>
+        <tr>
+          <td><label for="nik">NIK :</label></td>
+          <td><input type="text" name="nik" size="30" required placeholder="Masukkan NIK Anda"></td>
+        </tr>
+        <tr>
+          <td><label for="nisn">NISN :</label></td>
+          <td><input type="text" name="nisn" size="30" required placeholder="Masukkan NISN Anda"></td>
+        </tr>
+        <tr>
+          <td><label for="ttl">TTL :</label></td>
+          <td><input type="text" name="ttl" size="30" required placeholder="Masukkan TTL Anda"></td>
+        </tr>
+        <tr>
+          <tr>
+          <td><label for="Jenis kelamin">Jenis kelamin :</label></td>
+          <td>
+            <select name="Jenis kelamin" required>
+              <option>Laki-Laki</option>
+              <option>Perempuan</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="alamat">Alamat :</label></td>
+          <td><textarea name="alamat" rows="3" cols="30" required placeholder="Masukkan Alamat Anda"></textarea></td>
+        </tr>
+        <tr>
+          <td><label for="email">Email :</label></td>
+          <td><input type="email" name="email" size="30" required placeholder="Masukkan Email Anda"></td>
+        </tr>
+        <tr>
+          <td><label for="hp">No HP :</label></td>
+          <td><input type="number" name="hp" size="30" required placeholder="Masukkan Nomor HP"></td>
+        </tr>
+        <tr>
+          <td><label for="usia">Usia :</label></td>
+          <td><input type="text" name="usia" size="30" required placeholder="Masukkan Usia Anda"></td>
+        </tr>
+        <tr>
+          <td><label for="pendidikan">Pendidikan :</label></td>
+          <td>
+            <select name="pendidikan" required>
+              <option>SD Sederajat</option>
+              <option>SMP Sederajat</option>
+              <option>SMA / SMK Sederajat</option>
+              <option>Sarjana</option>
+              <option>Magister</option>
+              <option>Profesor</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="pekerjaan">Pekerjaan :</label></td>
+          <td>
+            <select name="pekerjaan" required>
+              <option>Karyawan Swasta</option>
+              <option>Wirausaha</option>
+              <option>Karyawan Negeri</option>
+              <option>Ibu Rumah Tangga</option>
+              <option>Pelajar</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="kk">Format PDF KK :</label></td>
+          <td><input type="file" name="kk" accept="application/pdf"></td>
+        </tr>
+        <tr>
+          <td><label for="akte">Format PDF Akte :</label></td>
+          <td><input type="file" name="akte" accept="application/pdf"></td>
+        </tr>
+      </table>
+
+      <div class="form-actions">
+        <input type="submit" value="Kirim" name="kirim" class="btn">
+        <input type="reset" value="Ulang" name="ulang" class="btn outline">
+      </div>
+    </form>
+  </fieldset>
+</body>
+</html>
